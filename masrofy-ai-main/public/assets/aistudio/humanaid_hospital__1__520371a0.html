@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+
+<html class="h-full" dir="rtl" lang="ar"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_tab" name="shell-type"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { colors: { "on-surface": "#0b1c30", "on-tertiary-fixed": "#141b2b", "on-error-container": "#93000a", "on-tertiary-fixed-variant": "#404758", "inverse-surface": "#213145", "inverse-primary": "#6bd8cb", "surface-bright": "#f8f9ff", "on-secondary": "#ffffff", "on-surface-variant": "#3d4947", "outline": "#6d7a77", "on-tertiary": "#ffffff", "surface-container-highest": "#d3e4fe", "on-secondary-fixed-variant": "#8e0048", "error-container": "#ffdad6", "on-primary": "#ffffff", "tertiary": "#555c6e", "surface": "#f8f9ff", "on-background": "#0b1c30", "tertiary-fixed": "#dce2f7", "secondary-fixed": "#ffd9e2", "primary-fixed-dim": "#6bd8cb", "surface-container-high": "#dce9ff", "secondary-container": "#da2676", "tertiary-fixed-dim": "#c0c6db", "primary-fixed": "#89f5e7", "on-tertiary-container": "#fefcff", "on-primary-container": "#f4fffc", "on-secondary-fixed": "#3f001c", "error": "#ba1a1a", "primary-container": "#008378", "surface-container": "#e5eeff", "surface-dim": "#cbdbf5", "on-primary-fixed-variant": "#005049", "background": "#f8f9ff", "on-error": "#ffffff", "inverse-on-surface": "#eaf1ff", "surface-tint": "#006a61", "surface-container-low": "#eff4ff", "outline-variant": "#bcc9c6", "secondary": "#b5005d", "on-primary-fixed": "#00201d", "surface-container-lowest": "#ffffff", "primary": "#00685f", "tertiary-container": "#6e7487", "surface-variant": "#d3e4fe", "on-secondary-container": "#fffbff", "secondary-fixed-dim": "#ffb1c7" }, borderRadius: { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, spacing: { "space-md": "1rem", "space-sm": "0.5rem", "gutter": "1rem", "space-xl": "2rem", "margin-mobile": "1rem", "margin": "1rem", "gutter-mobile": "0.75rem", "margin-tablet": "1.5rem", "space-xs": "0.25rem", "space-lg": "1.5rem" }, fontFamily: { "label-sm": ["Plus Jakarta Sans"], "display-lg-mobile": ["Plus Jakarta Sans"], "headline-sm": ["Plus Jakarta Sans"], "display-lg": ["Plus Jakarta Sans"], "body-md": ["Plus Jakarta Sans"], "body-lg": ["Plus Jakarta Sans"], "headline-lg": ["Plus Jakarta Sans"], "headline-md": ["Plus Jakarta Sans"], "headline-lg-mobile": ["Plus Jakarta Sans"], "label-md": ["Plus Jakarta Sans"], "body-sm": ["Plus Jakarta Sans"], "label-lg": ["Plus Jakarta Sans"], "title-md": ["Plus Jakarta Sans"] }, fontSize: { "label-sm": ["11px", { "lineHeight": "14px", "letterSpacing": "0.03em", "fontWeight": "500" }], "display-lg-mobile": ["28px", { "lineHeight": "36px", "letterSpacing": "-0.01em", "fontWeight": "700" }], "headline-sm": ["18px", { "lineHeight": "24px", "fontWeight": "600" }], "display-lg": ["36px", { "lineHeight": "44px", "letterSpacing": "-0.02em", "fontWeight": "700" }], "body-md": ["14px", { "lineHeight": "20px", "fontWeight": "400" }], "body-lg": ["16px", { "lineHeight": "24px", "fontWeight": "400" }], "headline-lg": ["28px", { "lineHeight": "36px", "letterSpacing": "-0.01em", "fontWeight": "600" }], "headline-md": ["22px", { "lineHeight": "28px", "fontWeight": "600" }], "headline-lg-mobile": ["24px", { "lineHeight": "32px", "fontWeight": "600" }], "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "600" }], "body-sm": ["12px", { "lineHeight": "16px", "fontWeight": "400" }], "label-lg": ["14px", { "lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "600" }], "title-md": ["16px", { "lineHeight": "22px", "fontWeight": "600" }] } } } }</script><style>@layer base{html,body{width:100%;margin:0;padding:0;font-family:'Plus Jakarta Sans',sans-serif;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}[data-theme="black"]{--color-surface:#0f172a;--color-on-surface:#f8fafc;--color-surface-container-low:#1e293b;}[data-theme="rose"]{--color-primary:#da2676;--color-primary-container:#ffd9e2;}[data-theme="white"]{--color-surface:#ffffff;--color-surface-container-low:#f1f5f9;}</style><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head><body class="bg-surface text-on-surface flex flex-col min-h-full transition-colors duration-200"><header class="fixed top-0 w-full z-50 bg-surface/90 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)] pt-safe"><div class="h-28 px-margin-mobile flex flex-col justify-between py-space-xs"><div class="flex items-center justify-between w-full h-12"><div class="flex items-center gap-space-sm"><div class="w-10 h-10 rounded-full bg-primary-container flex items-center justify-center text-on-primary-container shadow-[0_1px_3px_0_rgba(15,23,42,0.04)]"><span class="material-symbols-outlined text-[22px]">local_hospital</span></div><div class="flex flex-col"><span class="font-headline-sm text-headline-sm text-on-surface leading-tight tracking-tight">مستشفى HumanAid</span><span class="font-label-sm text-label-sm text-on-surface-variant">Al Raisiya</span></div></div><div class="flex items-center gap-space-sm"><div class="flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-surface-container-high text-on-surface-variant shadow-[0_1px_2px_-1px_rgba(15,23,42,0.02)]"><span class="w-2 h-2 rounded-full bg-outline animate-pulse"></span><span class="font-label-sm text-label-sm">غير متصل</span></div><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div><div class="flex items-center justify-between px-space-xs py-1 rounded-full bg-surface-container-low shadow-[0_1px_3px_0_rgba(15,23,42,0.04)] w-full overflow-x-auto"><span class="font-label-sm text-label-sm text-on-surface-variant pr-space-xs whitespace-nowrap">المظهر السريري:</span><div class="flex items-center gap-1"><button class="px-2 py-0.5 rounded-full font-label-sm text-label-sm bg-primary text-on-primary flex items-center gap-1 transition-transform active:scale-95" onclick="document.documentElement.setAttribute('data-theme','teal')" type="button"><span class="w-2 h-2 rounded-full bg-primary-fixed"></span><span>تركوازي</span></button><button class="px-2 py-0.5 rounded-full font-label-sm text-label-sm bg-inverse-surface text-inverse-on-surface flex items-center gap-1 transition-transform active:scale-95" onclick="document.documentElement.setAttribute('data-theme','black')" type="button"><span class="w-2 h-2 rounded-full bg-surface-bright"></span><span>داكن</span></button><button class="px-2 py-0.5 rounded-full font-label-sm text-label-sm bg-secondary-fixed text-on-secondary-fixed-variant flex items-center gap-1 transition-transform active:scale-95" onclick="document.documentElement.setAttribute('data-theme','rose')" type="button"><span class="w-2 h-2 rounded-full bg-secondary"></span><span>وردي</span></button><button class="px-2 py-0.5 rounded-full font-label-sm text-label-sm bg-surface-container-lowest text-on-surface flex items-center gap-1 transition-transform active:scale-95 shadow-[0_1px_2px_rgba(0,0,0,0.03)]" onclick="document.documentElement.setAttribute('data-theme','white')" type="button"><span class="w-2 h-2 rounded-full bg-primary"></span><span>نقي</span></button></div></div></div></header><main class="flex-1 flex flex-col relative w-full pt-28 pb-24 px-margin-mobile bg-surface"><div class="flex flex-col w-full gap-space-md" id="app-root">
+<!-- Offline Status & Storage Ribbon (Material 3 Banner) -->
+<div class="w-full bg-surface-container-low rounded-xl p-space-sm flex items-center justify-between shadow-[0_1px_3px_0_rgba(15,23,42,0.04)]">
+<div class="flex items-center gap-space-xs min-w-0">
+<span class="w-2.5 h-2.5 rounded-full bg-primary animate-ping"></span>
+<span class="w-2 h-2 rounded-full bg-primary -mr-3.5"></span>
+<div class="flex flex-col pr-1 truncate">
+<span class="font-label-md text-label-md text-on-surface font-bold leading-tight">مزامنة محلية نشطة (Offline-First)</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant truncate">قاعدة بيانات مشفرة SQLite • جاهز للصرف الميداني</span>
+</div>
+</div>
+<div class="flex items-center gap-1 bg-surface-container-lowest px-2 py-1 rounded-full shadow-sm text-primary">
+<span class="material-symbols-outlined text-[16px]">storage</span>
+<span class="font-label-sm text-label-sm font-bold">100% محلي</span>
+</div>
+</div>
+<!-- Operational Overview - Bento Metric Grid -->
+<div class="grid grid-cols-2 gap-gutter-mobile">
+<!-- Stat 1: Total Beneficiaries -->
+<div class="bg-surface-container-lowest rounded-xl p-space-sm flex flex-col justify-between shadow-[0_1px_3px_0_rgba(15,23,42,0.04)] relative overflow-hidden group">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-on-surface-variant font-medium">إجمالي المستفيدين</span>
+<div class="w-7 h-7 rounded-full bg-surface-container flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[16px]">groups</span>
+</div>
+</div>
+<div class="mt-2">
+<div class="flex items-baseline gap-1">
+<span class="font-headline-lg-mobile text-headline-lg-mobile text-on-surface font-bold">1,482</span>
+<span class="font-label-sm text-label-sm text-primary font-bold">حالة</span>
+</div>
+<div class="flex items-center gap-1 mt-1 text-primary">
+<span class="material-symbols-outlined text-[14px]">trending_up</span>
+<span class="font-label-sm text-label-sm">+18 حالة جديدة اليوم</span>
+</div>
+</div>
+</div>
+<!-- Stat 2: Distributed Today -->
+<div class="bg-surface-container-lowest rounded-xl p-space-sm flex flex-col justify-between shadow-[0_1px_3px_0_rgba(15,23,42,0.04)] relative overflow-hidden">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-on-surface-variant font-medium">صرف المساعدات اليوم</span>
+<div class="w-7 h-7 rounded-full bg-primary-fixed flex items-center justify-center text-on-primary-fixed-variant">
+<span class="material-symbols-outlined text-[16px]">volunteer_activism</span>
+</div>
+</div>
+<div class="mt-2">
+<div class="flex items-baseline gap-1">
+<span class="font-headline-lg-mobile text-headline-lg-mobile text-on-surface font-bold">42</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">طرد مُسلم</span>
+</div>
+<div class="w-full bg-surface-container rounded-full h-1.5 mt-2 overflow-hidden">
+<div class="bg-primary h-full rounded-full" style="width: 68%;"></div>
+</div>
+</div>
+</div>
+<!-- Stat 3: Stock Remaining -->
+<div class="bg-surface-container-lowest rounded-xl p-space-sm flex flex-col justify-between shadow-[0_1px_3px_0_rgba(15,23,42,0.04)]">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-on-surface-variant font-medium">الرصيد المتاح بالمستودع</span>
+<div class="w-7 h-7 rounded-full bg-surface-container flex items-center justify-center text-tertiary">
+<span class="material-symbols-outlined text-[16px]">inventory_2</span>
+</div>
+</div>
+<div class="mt-2">
+<div class="flex items-baseline gap-1">
+<span class="font-headline-lg-mobile text-headline-lg-mobile text-on-surface font-bold">940</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">طرد إغاثي</span>
+</div>
+<span class="font-label-sm text-label-sm text-outline mt-1 block">تغطية تكفي لـ 14 يوماً</span>
+</div>
+</div>
+<!-- Stat 4: Critical Stock Alert -->
+<div class="bg-error-container rounded-xl p-space-sm flex flex-col justify-between text-on-error-container shadow-[0_1px_3px_0_rgba(15,23,42,0.04)]">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm font-bold flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px]">warning</span>
+          نقص حرج!
+        </span>
+<span class="w-2 h-2 rounded-full bg-error animate-ping"></span>
+</div>
+<div class="mt-1">
+<span class="font-title-md text-title-md font-bold block leading-snug">طرد النظافة الصحية</span>
+<div class="flex items-baseline justify-between mt-1">
+<span class="font-label-sm text-label-sm">المتبقي:</span>
+<span class="font-headline-sm text-headline-sm font-bold text-error">8 فقط</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Primary Rapid Dispatch Banner (Heroic CTA Card) -->
+<div class="relative overflow-hidden rounded-xl bg-gradient-to-l from-primary to-primary-container text-on-primary p-space-md shadow-[0_4px_12px_rgba(0,104,95,0.2)]">
+<div class="flex flex-col gap-space-xs z-10 relative">
+<div class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-on-primary/15 self-start text-on-primary">
+<span class="material-symbols-outlined text-[14px]">bolt</span>
+<span class="font-label-sm text-label-sm">الصرف السريع بالمصادقة البيومترية</span>
+</div>
+<h2 class="font-headline-sm text-headline-sm font-bold text-on-primary mt-1">صرف مساعدة إنسانية فورية</h2>
+<p class="font-body-sm text-body-sm text-on-primary/80 line-clamp-2">تسجيل صرف الطرود الغذائية والطبية مباشرة لأجنحة المستشفى بدون تأخير وبشكل فوري.</p>
+<div class="flex items-center gap-space-sm mt-2">
+<button class="flex-1 bg-surface-container-lowest text-primary rounded-full py-2.5 px-space-md font-label-lg text-label-lg font-bold flex items-center justify-center gap-2 active:scale-95 transition-transform shadow-md" id="btn-quick-dispense" type="button">
+<span class="material-symbols-outlined text-[20px]">check_circle</span>
+<span>صرف الآن</span>
+</button>
+<button class="w-11 h-11 rounded-full bg-on-primary/20 hover:bg-on-primary/30 flex items-center justify-center text-on-primary active:scale-90 transition-transform" id="btn-scan-qr" type="button">
+<span class="material-symbols-outlined text-[22px]">qr_code_scanner</span>
+</button>
+</div>
+</div>
+<!-- Ambient Medical Cross Glow in Background -->
+<div class="absolute -bottom-6 -left-6 opacity-10 pointer-events-none">
+<span class="material-symbols-outlined text-[140px] text-on-primary">medical_services</span>
+</div>
+</div>
+<!-- Fast Action Matrix & Shortcuts -->
+<div class="flex items-center gap-2 overflow-x-auto pb-1 -mx-margin-mobile px-margin-mobile">
+<button class="shrink-0 bg-surface-container-lowest text-on-surface py-2 px-space-md rounded-full shadow-[0_1px_2px_rgba(15,23,42,0.04)] flex items-center gap-1.5 active:scale-95 transition-all" type="button">
+<span class="material-symbols-outlined text-primary text-[18px]">person_add</span>
+<span class="font-label-md text-label-md font-semibold">تسجيل مستفيد جديد</span>
+</button>
+<button class="shrink-0 bg-surface-container-lowest text-on-surface py-2 px-space-md rounded-full shadow-[0_1px_2px_rgba(15,23,42,0.04)] flex items-center gap-1.5 active:scale-95 transition-all" type="button">
+<span class="material-symbols-outlined text-primary text-[18px]">barcode_scanner</span>
+<span class="font-label-md text-label-md font-semibold">مسح باركود البطاقة</span>
+</button>
+<button class="shrink-0 bg-surface-container-lowest text-on-surface py-2 px-space-md rounded-full shadow-[0_1px_2px_rgba(15,23,42,0.04)] flex items-center gap-1.5 active:scale-95 transition-all" type="button">
+<span class="material-symbols-outlined text-primary text-[18px]">print</span>
+<span class="font-label-md text-label-md font-semibold">طباعة كشف الجناح</span>
+</button>
+</div>
+<!-- Humanitarian Care In-Action: Active In-Ward Beneficiaries -->
+<div class="flex flex-col gap-space-sm mt-1">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<h3 class="font-headline-sm text-headline-sm font-bold text-on-surface">مستفيدو العناية الميدانية اليوم</h3>
+<span class="bg-primary-container text-on-primary-container font-label-sm text-label-sm font-bold px-2 py-0.5 rounded-full">3 معلق</span>
+</div>
+<button class="font-label-md text-label-md text-primary font-bold flex items-center gap-0.5" type="button">
+<span>عرض الكل</span>
+<span class="material-symbols-outlined text-[16px]">chevron_left</span>
+</button>
+</div>
+<!-- Beneficiary Card 1: Maternity Ward -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-[0_1px_3px_0_rgba(15,23,42,0.04)] flex flex-col gap-space-sm relative overflow-hidden">
+<div class="flex items-start justify-between">
+<div class="flex items-center gap-space-sm">
+<div class="w-12 h-12 rounded-full overflow-hidden shrink-0 bg-surface-container">
+<img class="w-full h-full object-cover" data-alt="A portrait of a compassionate Arab mother holding her newborn baby safely in a hospital ward, soft clinical warm lighting, natural documentary photography style, teal and clean white medical tones" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAbsevIq51TBVsQcfMH_ea_9gtU6SFEmn4J2koaJuF3b-IZiRXGIbaI7nDSp4VVB9uK4LBYBbeNDyfxim3S7qhTpncicBoaXozGjuK2DZg0d3MrsU9WBSzxOSBfPa15yx7ln0ja4CdCV0pS88usvsOBFFRdFRGoUFaF048NdaAAW54tJBif-Kra1-7l-9W7CHl-29m2D8JVZ76DU9X7de5f18z3GMXbcu3ZONYqu9Tv"/>
+</div>
+<div class="flex flex-col">
+<div class="flex items-center gap-1.5">
+<span class="font-title-md text-title-md font-bold text-on-surface">مريم العبدالله</span>
+<span class="px-1.5 py-0.5 rounded bg-secondary-fixed text-on-secondary-fixed-variant font-label-sm text-label-sm font-bold">أولوية عاجلة</span>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant">قسم الأمومة والولادة • سرير رقم B-14</span>
+<span class="font-label-sm text-label-sm text-outline">معرف المستفيد: #HA-84920</span>
+</div>
+</div>
+<div class="w-8 h-8 rounded-full bg-surface-container-high flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[18px]">crib</span>
+</div>
+</div>
+<div class="bg-surface-container-low rounded-lg p-space-xs flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[20px]">sanitizer</span>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md text-on-surface font-semibold">طرد رعاية حديثي الولادة والمكملات</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">حفاضات، حليب علاجي، فيتامين ك، معقمات</span>
+</div>
+</div>
+<span class="font-label-sm text-label-sm font-bold text-secondary">جاهز للصرف</span>
+</div>
+<div class="flex items-center gap-2 pt-1">
+<button class="flex-1 bg-primary text-on-primary rounded-full py-2 px-space-sm font-label-md text-label-md font-bold flex items-center justify-center gap-1.5 active:scale-95 transition-transform shadow-sm" onclick="triggerDispense('مريم العبدالله', 'طرد رعاية حديثي الولادة')" type="button">
+<span class="material-symbols-outlined text-[18px]">verified</span>
+<span>تسليم وتوثيق الصرف</span>
+</button>
+<button class="w-9 h-9 rounded-full bg-surface-container text-on-surface-variant flex items-center justify-center active:scale-90 transition-transform" type="button">
+<span class="material-symbols-outlined text-[18px]">receipt_long</span>
+</button>
+</div>
+</div>
+<!-- Beneficiary Card 2: Dialysis / Chronic Unit -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-[0_1px_3px_0_rgba(15,23,42,0.04)] flex flex-col gap-space-sm">
+<div class="flex items-start justify-between">
+<div class="flex items-center gap-space-sm">
+<div class="w-12 h-12 rounded-full overflow-hidden shrink-0 bg-surface-container">
+<img class="w-full h-full object-cover" data-alt="Close-up portrait of an elderly Middle Eastern patient with kind eyes resting in a clinical bed setting, soft documentary humanitarian photography, clean teal hospital ambiance" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDAUeqhkpZAaCjG5kdplqv3-aLDNNiDFDhMzFo9QZrxV1HmlPYo750goBkT6tLWWkv4VIwBGTOlEPOb-cHxaxeiGTEpJ4-hECNBTUFNHx8B_OvV8Y7SlthTmkqzWmiscEJeKCPVgzcf94HHYoVRiNSau4fanlWy9QFKjro_QQS-ebYBSByxuNTPoPfhoQdLHf8AmCBrL2-EUSgtuk6-5BJqN5ACbvtK_NpzfPzlhspR"/>
+</div>
+<div class="flex flex-col">
+<div class="flex items-center gap-1.5">
+<span class="font-title-md text-title-md font-bold text-on-surface">إبراهيم خالد النجار</span>
+<span class="px-1.5 py-0.5 rounded bg-surface-container-highest text-on-surface font-label-sm text-label-sm font-semibold">مستقر</span>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant">وحدة غسيل الكلى والأمراض المزمنة • سرير K-03</span>
+<span class="font-label-sm text-label-sm text-outline">معرف المستفيد: #HA-77312</span>
+</div>
+</div>
+<div class="w-8 h-8 rounded-full bg-surface-container-high flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[18px]">medication</span>
+</div>
+</div>
+<div class="bg-surface-container-low rounded-lg p-space-xs flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[20px]">package_2</span>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md text-on-surface font-semibold">طرد التغذية العلاجية الخاصة</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">محلول أملاح منخفض البوتاسيوم، بروتين نقي</span>
+</div>
+</div>
+<span class="font-label-sm text-label-sm font-bold text-primary">في مرحلة الفحص</span>
+</div>
+<div class="flex items-center gap-2 pt-1">
+<button class="flex-1 bg-primary text-on-primary rounded-full py-2 px-space-sm font-label-md text-label-md font-bold flex items-center justify-center gap-1.5 active:scale-95 transition-transform shadow-sm" onclick="triggerDispense('إبراهيم النجار', 'طرد التغذية العلاجية')" type="button">
+<span class="material-symbols-outlined text-[18px]">verified</span>
+<span>تسليم وتوثيق الصرف</span>
+</button>
+<button class="w-9 h-9 rounded-full bg-surface-container text-on-surface-variant flex items-center justify-center active:scale-90 transition-transform" type="button">
+<span class="material-symbols-outlined text-[18px]">receipt_long</span>
+</button>
+</div>
+</div>
+<!-- Beneficiary Card 3: Pediatric Emergency -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-[0_1px_3px_0_rgba(15,23,42,0.04)] flex flex-col gap-space-sm">
+<div class="flex items-start justify-between">
+<div class="flex items-center gap-space-sm">
+<div class="w-12 h-12 rounded-full overflow-hidden shrink-0 bg-surface-container">
+<img class="w-full h-full object-cover" data-alt="A portrait of a young refugee child smiling gently with a clean bandage on the arm, medical hospital background with soft daylight, warm hopeful humanitarian photography" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDXxjZKc9wM5O6aNqYRD6BzcTy78lYqbNPbELeLrDhSg3jA0v2QO7y8vkG9gNMuinrBJbOhW2IQprsGsefYWfNvRbo0cLM-VJkD4myabBfWW7KDLc7ABk9gwzQ1NcCFtfO7VGlujM8I-6CYsQ2SRFBsgcp3TlveNmZ7vAttlPuLohxlvZK4mn_U-KQXmD5cRMC5ME9bmnWPjX9l5MvUp_-0V2TbEeyoKSzlfeSpIFvf"/>
+</div>
+<div class="flex flex-col">
+<div class="flex items-center gap-1.5">
+<span class="font-title-md text-title-md font-bold text-on-surface">سارة وسيم الجابري</span>
+<span class="px-1.5 py-0.5 rounded bg-error-container text-on-error-container font-label-sm text-label-sm font-bold">فوري</span>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant">طوارئ الأطفال • سرير P-09</span>
+<span class="font-label-sm text-label-sm text-outline">معرف المستفيد: #HA-90118</span>
+</div>
+</div>
+<div class="w-8 h-8 rounded-full bg-surface-container-high flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[18px]">child_care</span>
+</div>
+</div>
+<div class="bg-surface-container-low rounded-lg p-space-xs flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[20px]">vaccines</span>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md text-on-surface font-semibold">حقيبة ضمادات وحروق وجفاف</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">مضادات حيوية موضعية، أملاح إمهاء فموي</span>
+</div>
+</div>
+<span class="font-label-sm text-label-sm font-bold text-error">طلب عاجل</span>
+</div>
+<div class="flex items-center gap-2 pt-1">
+<button class="flex-1 bg-primary text-on-primary rounded-full py-2 px-space-sm font-label-md text-label-md font-bold flex items-center justify-center gap-1.5 active:scale-95 transition-transform shadow-sm" onclick="triggerDispense('سارة الجابري', 'حقيبة ضمادات وحروق')" type="button">
+<span class="material-symbols-outlined text-[18px]">verified</span>
+<span>تسليم وتوثيق الصرف</span>
+</button>
+<button class="w-9 h-9 rounded-full bg-surface-container text-on-surface-variant flex items-center justify-center active:scale-90 transition-transform" type="button">
+<span class="material-symbols-outlined text-[18px]">receipt_long</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Humanitarian Warehouse Logistics Mini-Map / Distribution Station -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-[0_1px_3px_0_rgba(15,23,42,0.04)] flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[20px]">local_shipping</span>
+<span class="font-title-md text-title-md font-bold text-on-surface">نقطة التوزيع المركزية - مستودع المشفى</span>
+</div>
+<span class="font-label-sm text-label-sm text-primary font-bold">بوابة الشرق</span>
+</div>
+<!-- Map View trigger container with data-location -->
+<div class="w-full h-36 bg-cover bg-center rounded-lg relative overflow-hidden flex flex-col justify-end p-space-sm" data-location="Hospital Humanitarian Relief Distribution Center" style="background-image: url('https://www.gstatic.com/labs-code/stitch/stitch-placeholder-300x300.svg')">
+<div class="absolute inset-0 bg-gradient-to-t from-on-surface/80 via-transparent to-transparent"></div>
+<div class="relative z-10 flex items-center justify-between text-on-primary">
+<div class="flex flex-col">
+<span class="font-label-md text-label-md font-bold">الشاحنة الإغاثية رقم 4 وصلت المستودع</span>
+<span class="font-label-sm text-label-sm opacity-90">تم تفريغ 120 طرد إضافي محلياً</span>
+</div>
+<span class="material-symbols-outlined text-primary-fixed">check_circle</span>
+</div>
+</div>
+</div>
+<!-- Interactive Confirmation Dialog / Toast Placeholder -->
+<div class="fixed bottom-24 right-4 left-4 z-50 transform translate-y-32 transition-transform duration-300 ease-out pointer-events-none" id="dispense-toast">
+<div class="bg-inverse-surface text-inverse-on-surface rounded-xl p-space-sm shadow-xl flex items-center justify-between">
+<div class="flex items-center gap-2 min-w-0">
+<span class="material-symbols-outlined text-inverse-primary text-[24px]">task_alt</span>
+<div class="flex flex-col truncate">
+<span class="font-label-md text-label-md font-bold" id="toast-title">تم توثيق الصرف بنجاح!</span>
+<span class="font-label-sm text-label-sm text-inverse-on-surface/80 truncate" id="toast-desc">سُجل في قاعدة البيانات المحلية</span>
+</div>
+</div>
+<span class="font-label-sm text-label-sm text-inverse-primary font-bold px-2 py-1 bg-surface-container-highest/20 rounded-full">محلي Offline</span>
+</div>
+</div>
+</div>
+<script>
+  // Dynamic Live Color Theme Switcher Logic
+  function setClinicalTheme(themeName) {
+    document.documentElement.setAttribute('data-theme', themeName);
+    
+    // Store preference in localStorage for persistent offline sessions
+    try {
+      localStorage.setItem('humanaid_theme', themeName);
+    } catch(e) {}
+  }
+
+  // Restore saved theme on launch
+  (function initTheme() {
+    try {
+      const savedTheme = localStorage.getItem('humanaid_theme');
+      if (savedTheme) {
+        document.documentElement.setAttribute('data-theme', savedTheme);
+      }
+    } catch(e) {}
+  })();
+
+  // Instant Dispense Confirmation Toast Interaction
+  function triggerDispense(beneficiaryName, itemPackage) {
+    const toast = document.getElementById('dispense-toast');
+    const toastTitle = document.getElementById('toast-title');
+    const toastDesc = document.getElementById('toast-desc');
+
+    if (toast && toastTitle && toastDesc) {
+      toastTitle.textContent = `تم صرف: ${itemPackage}`;
+      toastDesc.textContent = `المستفيد: ${beneficiaryName} • حُفظ محلياً في SQLite`;
+      
+      toast.classList.remove('translate-y-32', 'pointer-events-none');
+      toast.classList.add('translate-y-0');
+
+      setTimeout(() => {
+        toast.classList.remove('translate-y-0');
+        toast.classList.add('translate-y-32', 'pointer-events-none');
+      }, 3500);
+    }
+  }
+
+  // Quick Action Buttons
+  document.getElementById('btn-quick-dispense')?.addEventListener('click', () => {
+    triggerDispense('حالة طوارئ ميدانية', 'طرد إغاثي فوري شامل');
+  });
+
+  document.getElementById('btn-scan-qr')?.addEventListener('click', () => {
+    triggerDispense('مسح الكود السريع #HA-908', 'طرد تغذية مستعجل');
+  });
+</script></main><nav class="fixed bottom-0 w-full z-50 pb-safe bg-surface/90 backdrop-blur-xl shadow-[0_4px_20px_-2px_rgba(15,23,42,0.06)]" data-active-classes="text-primary font-bold"><div class="flex justify-around items-center h-20 px-space-xs"><a aria-current="page" class="flex flex-col items-center justify-center min-w-[64px] min-h-[48px] py-1 gap-1 transition-all text-primary font-bold" data-path="al-raisiya" href="#"><div class="w-16 h-8 rounded-full flex items-center justify-center transition-colors"><span class="material-symbols-outlined text-[24px]">home</span></div><span class="font-label-sm text-label-sm">الرئيسية</span></a><a class="flex flex-col items-center justify-center min-w-[64px] min-h-[48px] py-1 gap-1 text-on-surface-variant hover:text-on-surface transition-all" data-path="al-mustafidin" href="#"><div class="w-16 h-8 rounded-full flex items-center justify-center transition-colors"><span class="material-symbols-outlined text-[24px]">groups</span></div><span class="font-label-sm text-label-sm">المستفيدين</span></a><a class="flex flex-col items-center justify-center min-w-[64px] min-h-[48px] py-1 gap-1 text-on-surface-variant hover:text-on-surface transition-all" data-path="sarf-musaada" href="#"><div class="w-16 h-8 rounded-full flex items-center justify-center transition-colors"><span class="material-symbols-outlined text-[24px]">volunteer_activism</span></div><span class="font-label-sm text-label-sm">صرف مساعدة</span></a><a class="flex flex-col items-center justify-center min-w-[64px] min-h-[48px] py-1 gap-1 text-on-surface-variant hover:text-on-surface transition-all" data-path="al-taqarir" href="#"><div class="w-16 h-8 rounded-full flex items-center justify-center transition-colors"><span class="material-symbols-outlined text-[24px]">bar_chart</span></div><span class="font-label-sm text-label-sm">التقارير</span></a></div></nav></body></html>
